@@ -1,3 +1,4 @@
 Name: Mariami
 Location: Kutaisi, Georgia
 Role: Front-end student
+Interests: UI/UX, anime art, retro aesthetics
